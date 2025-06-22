@@ -37,15 +37,6 @@ Besides the base packages in Buildroot, we may use:
 
 This is an original project. No reused work from prior semesters or other coursework will be leveraged in its final form.
 
----
-
-## Source Code Organization
-
-- **Buildroot config** and patches will be hosted at: [TBD → your GitHub repo]
-- **Streaming script/application** will be hosted at: [TBD → possibly a separate repo or subdirectory]
-- No additional repos currently requested.
-
----
 
 ## Group Overview
 
@@ -57,7 +48,7 @@ This is an **individual project**.
 
 ## Schedule Page
 
-[📅 Project Timeline & Scrum Schedule → https://github.com/users/Priyanshu-Shah/projects/1/views/1]
+📅  [Project Timeline & Scrum Schedule](https://github.com/users/Priyanshu-Shah/projects/1/views/1)
 
 ---
 
