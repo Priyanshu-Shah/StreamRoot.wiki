@@ -57,7 +57,7 @@ This is an **individual project**.
 
 ## Schedule Page
 
-[📅 Project Timeline & Scrum Schedule → ]
+[📅 Project Timeline & Scrum Schedule → https://github.com/users/Priyanshu-Shah/projects/1/views/1]
 
 ---
 
