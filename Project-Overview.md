@@ -11,19 +11,19 @@
 
 ## Hardware Platform
 
-- **Target Hardware**: Raspberry Pi 3 Model B
-- **Camera Module**: Raspberry Pi Camera Module 3 (Sony IMX708)
+- **Target Hardware**: Raspberry Pi 4 Model B
+- **Camera Module**: Raspberry Pi Camera Module 2 (Sony IMX219)
 
 We will support this hardware via:
 - Buildroot’s Raspberry Pi defconfig and board support
 - Enabling V4L2/libcamera in kernel config
 - Adding necessary device tree overlays (`start_x=1`, `gpu_mem=128`) in `config.txt`
 
-> 📦 We plan to **source the Raspberry Pi 3 and Camera Module 3 ourselves**.
+> 📦 We plan to **source the Raspberry Pi 4b and Camera Module 2 ourselves**.
 
 Relevant links:
-- [Buildroot RPi3 support](https://elinux.org/Buildroot:Raspberry_Pi)
-- [Camera Module 3 Docs](https://www.raspberrypi.com/documentation/accessories/camera.html)
+- [Buildroot RPi4 support](https://elinux.org/Buildroot:Raspberry_Pi)
+- [Camera Module 2 Docs](https://www.raspberrypi.com/documentation/accessories/camera.html)
 
 ---
 
