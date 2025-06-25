@@ -23,7 +23,7 @@ We will support this hardware via:
 
 Relevant links:
 - [Buildroot RPi4 support](https://elinux.org/Buildroot:Raspberry_Pi)
-- [Camera Module 2 Docs](https://www.raspberrypi.com/documentation/accessories/camera.html)
+- [Camera Module 2 Docs](https://www.raspberrypi.com/documentation)
 
 ---
 
@@ -32,7 +32,7 @@ Relevant links:
 Besides the base packages in Buildroot, we may use:
 - **libcamera** (for newer camera APIs)
 - **v4l-utils** (for testing camera interaction)
-- **mjpg-streamer** or **GStreamer** for lightweight streaming
+- **socket** for lightweight streaming
 
 
 ## Shared Material
